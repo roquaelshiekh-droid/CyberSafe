@@ -1,55 +1,71 @@
-CyberSafe – Cybersecurity Awareness Platform
+CyberSafe
 
-CyberSafe is an interactive educational platform designed to promote cybersecurity awareness and help users understand essential digital security concepts.
+Interactive Cybersecurity Awareness Platform
 
-About the Project
+CyberSafe is a beginner-friendly educational web application designed to introduce users to essential cybersecurity concepts and promote safer digital habits.
 
-CyberSafe introduces users to common cybersecurity threats and encourages safer online practices through educational content and an interactive quiz.
+The project aims to make cybersecurity awareness more accessible through interactive lessons, quizzes, and educational content.
 
-The project was developed as a personal learning project to apply front-end web development skills while exploring the field of cybersecurity.
+Project Objectives
 
-Features
+- Introduce users to fundamental cybersecurity concepts.
+- Raise awareness of common online threats.
+- Encourage responsible digital behavior.
+- Help users understand the importance of protecting personal information.
 
-- Modern and responsive user interface.
-- Cybersecurity awareness sections.
-- Educational topics covering:
-  - Phishing Attacks
-  - Password Security
-  - Online Privacy
-  - Malware Awareness
-- Interactive cybersecurity quiz with 10 questions.
-- Instant answer feedback and explanations.
-- Automatic score calculation.
-- Final quiz results and restart functionality.
+Key Features
+
+- Interactive Learning: Educational lessons covering cybersecurity fundamentals.
+- Knowledge Quizzes: Interactive questions to test users' understanding.
+- Instant Feedback: Explanations to support learning and improve understanding.
+- Progress Tracking: Track learning progress and quiz performance.
+- Responsive Interface: A user-friendly design for an accessible learning experience.
+
+Learning Topics
+
+- Cybersecurity Fundamentals
+- Password Security
+- Phishing Awareness
+- Online Safety
+- Digital Privacy
 
 Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+Technology| Purpose
+HTML5| Web page structure
+CSS3| Styling and user interface
+JavaScript| Interactive features and functionality
 
-Project Structure
+Getting Started
 
-CyberSafe/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+To explore CyberSafe:
 
-How to Run
+1. Open the live website.
+2. Navigate through the educational lessons.
+3. Complete the interactive quizzes.
+4. Explore the learning content and test your knowledge.
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open "index.html" in a web browser.
-4. Explore the learning sections and take the interactive quiz.
+Live Demo
 
-Project Purpose
+"Visit CyberSafe" (https://roquaelsheikh-droid.github.io/CyberSafe/)
 
-The purpose of CyberSafe is to combine front-end development with cybersecurity education and promote awareness of common digital threats.
+ Project Repository
 
-Developer
+"View Source Code on GitHub" (https://github.com/roquaelsheikh-droid/CyberSafe)
 
-Developed as a personal educational project.
+About the Project
 
-CyberSafe – Building Awareness. Promoting Digital Safety.
+CyberSafe was developed as a personal learning project to explore web development and cybersecurity awareness.
+
+Through this project, I aimed to combine my growing interest in cybersecurity with practical programming skills while developing an educational resource for safer digital practices.
+
+Future Improvements
+
+- Expand educational content.
+- Add more interactive learning activities.
+- Improve accessibility and user experience.
+- Introduce additional cybersecurity awareness topics.
+
+---
+
+CyberSafe — Building Awareness for a Safer Digital World.
